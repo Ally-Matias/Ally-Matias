@@ -3,7 +3,7 @@
 ### 👋 Opa, tudo bem? Eu sou Alliquison Matias.
 ### 🧑‍🎓 Formado em redes de computadores pela Universidade Federal do Ceará.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Work+Sans&size=24&duration=3500&color=05AEDB&center=true&vCenter=true&width=500&lines=Programador+Full-Stack;Freelancer;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Work+Sans&size=24&duration=3500&color=05AEDB&center=true&vCenter=true&width=500&lines=Desenvolvedor+Full-Stack;Freelancer;)](https://git.io/typing-svg)
 
   <img align="center" alt="GIF" src="https://github.com/Ally-Matias/Ally-Matias/blob/27ecdea24a3432a93b1bae6c0d2372d580d294aa/ezgif.com-gif-maker.gif?raw=true" width="400" height="220" />
 </div>
