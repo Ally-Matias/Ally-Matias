@@ -27,15 +27,15 @@
 
 <h3><b> 🔷 Front-End:</b></h3>
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,css,html,react,next,vue,styledcomponents,sass,tailwind&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,css,html,react,angular,vue,styledcomponents,sass,tailwind&perline=5)](https://skillicons.dev)
 
 <h3><b> 🔴 Back-End:</b></h3>
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,docker,dotnet&perline=4)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,docker,py,nginx,postgres,mongodb&perline=4)](https://skillicons.dev)
 
 <h3><b> 🔶 Outras ferramentas:</b></h3>
 
-[![My Skills](https://skillicons.dev/icons?i=aws,bash,git,github,figma&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=aws,bash,linux,git,github,gitlab,postman,figma&perline=5)](https://skillicons.dev)
 
 ## 📌 Alguns dos projetos Que Já Trabalhei:
 
