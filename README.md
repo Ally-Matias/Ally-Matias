@@ -56,7 +56,7 @@ Atuo no desenvolvimento full-stack de ponta a ponta com C#/.NET e Angular, na ar
 ### Projeto Cortex — Tecgraf/PUC-Rio (Petrobras)
  
 Aplicação de Inteligência Artificial Generativa para otimização da gestão de dados na indústria de óleo e gás.
-Atuei no desenvolvimento full-stack com Python e Angular, no desenvolvimento de funcionalidades integradas a IA Generativa (LLMs, RAG, embeddings, Text-to-SQL e tools) e no levantamento e validação de requisitos com clientes e stakeholders.
+Atuei no desenvolvimento full-stack com Python e Angular, no desenvolvimento de funcionalidades integradas a IA Generativa e no levantamento e validação de requisitos com clientes e stakeholders.
  
 ### [Startup ConecteVidas](https://github.com/Ally-Matias/ConecteVidas-MVP-Presentation)
  
